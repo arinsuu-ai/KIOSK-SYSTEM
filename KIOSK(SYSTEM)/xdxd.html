@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Place Order Example</title>
+  <style>
+    .ord {
+      padding: 15px 20px;
+      border-radius: 25px;
+      display: none; /* hidden by default */
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .counter {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TAPSILOG Button -->
+  <div id="TPSLOG">
+    <button id="tapa" onclick="tapa()" style="
+      font-size: 20px;
+      padding: 20px 50px;
+      border-radius: 25px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;">
+      <img src="https://via.placeholder.com/120x90" alt="button icon">
+      <span>TAPSILOG</span>
+      <span>₱80.00</span>
+    </button>
+  </div>
+
+  <!-- Counter Input -->
+  <div class="counter">
+    <button onclick="decreaseCount()">-</button>
+    <input type="text" id="orderCount" value="0" style="width: 40px; text-align: center;">
+    <button onclick="increaseCount()">+</button>
+  </div>
+
+  <!-- Place Order Button -->
+  <button class="ord" id="placeOrderBtn" onclick="placeOrder()">Place Order</button>
+
+  <script>
+    function tapa() {
+      document.getElementById("placeOrderBtn").style.display = "flex";
+    }
+
+    function placeOrder() {
+      const input = document.getElementById("orderCount");
+      const button = document.getElementById("placeOrderBtn");
+
+      input.value = 0;
+      alert("THE ORDER HAS BEEN PLACED");
+
+      // Hide button again
+      button.style.display = "none";
+    }
+
+    function increaseCount() {
+      const input = document.getElementById("orderCount");
+      let value = parseInt(input.value) || 0;
+      input.value = value + 1;
+    }
+
+    function decreaseCount() {
+      const input = document.getElementById("orderCount");
+      let value = parseInt(input.value) || 0;
+      if (value > 0) input.value = value - 1;
+    }
+  </script>
+
+</body>
+</html>

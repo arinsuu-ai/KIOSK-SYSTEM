@@ -1,0 +1,72 @@
+body{
+    background-image: url("foods/unnamed.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+  }
+  
+  
+  
+  
+.return {
+  position: absolute;
+  top: 0px;
+  right: 144.5% ;
+  cursor: pointer;
+}
+  
+
+  .display {
+    background-color: #f0f0f0;
+    border-radius: 25px;
+    position: absolute;
+    left: auto;
+    margin: auto;
+    width: 350px;
+    height: 850px;
+    padding: 10px;
+    text-align: center;
+    margin-left: 200px;
+    margin-top: 50px;
+    border: 3px solid #000000;
+    }
+
+    .category-box {
+      background-color: #f0f0f0; /* Add a background to make it look like a box */
+      padding: 2px;
+      margin-bottom: 35px;
+      border: 1px solid #ccc;
+      text-align: center;
+      width: 200px;
+      display: inline-block;
+      margin-right: 15px;
+      margin-top: 5px;
+      } 
+
+  .MENU {
+    background-color: white;
+    border-radius: 25px;
+    position: absolute;
+    right: 25%;
+    width: 850px;
+    height: 850px;
+    padding: 10px;
+    text-align: center;
+    margin-left: 575.5px;
+    margin-top: 50px;
+    border: 3px solid #2f00ff;
+
+  }
+  h1 {
+    background-color: #f0f0f0; /* Add a background to make it look like a box */
+    padding: 5px;
+    margin-bottom: 35px;
+    border: 2px solid #ccc;
+    text-align: center;
+    width: 200px;
+    display: inline-block;
+    margin-right: 15px;
+    margin-top: 5px;
+
+  }

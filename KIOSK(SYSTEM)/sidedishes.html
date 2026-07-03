@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+<meta charset= "UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="sidedishes.css">
+<title>ORDERMENU</title>
+    </head>
+
+    <body>
+        <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo">
+              <img src="foods/bg2.png" alt="logo"></a>
+            </div>
+            <ul>
+                <li><a href="dashboard.html">Home</a></li>
+                <li><a href="ordermenu.html">Menu</a></li>
+                 <li><a href="about.html">About</a></li>
+            </ul>
+              <div class="cart">
+              <a href="orderDisplay.html">
+              <img src="foods/cart2.png" alt="cart">
+              </a>
+              </div>
+
+        </div>
+    </nav>
+
+                     <nav class="display">
+  <div class="category-box">
+    <h2>Menu Category</h2>
+  </div>
+
+  <ul class="nav-categories">
+    <li><a href="ordermenu.html" title="Proceed to SILOG">SILOG</a></li>
+    <li><a href="soup.html" title="Proceed to SIZZLING">SIZZLING</a></li>
+    <li><a href="sidedishes.html" title="Proceed to SIDE DISH">DESSERT</a></li>
+    <li><a href="drinks.html" title="Proceed to DRINKS">DRINKS</a></li>
+  </ul>
+</nav>
+
+
+ <div class="MENU">
+    <h1>DESSERT MENU</h1>
+    <div class="menu-items">
+          <div class="menu-item">
+                <button id="SISIG" onclick="SISIG()">
+                    <img src="foods/lf-removebg-preview.png" alt="button icon" class="button-img">
+                    <span class="button-text">LECHE FLAN</span>
+                    <span class="button-price">₱55.00</span>
+                </button>  
+            </div>
+            
+            <div class="menu-item">
+                <button id="ADB" onclick="ADOBO()">
+                    <img src="foods/halhalo-removebg-preview.png" alt="button icon" class="button-img">
+                    <span class="button-text">HALO HALO</span>
+                    <span class="button-price">₱40.00</span>
+                </button>  
+            </div>
+            
+            <div class="menu-item">
+                <button id="MENUDO" onclick="MENUDO()">
+                    <img src="foods/Maja-Blanca-con-Mais-removebg-preview.png" alt="button icon" class="button-img">
+                    <span class="button-text">MAJA BLANCA</span>
+                    <span class="button-price">₱30.00</span>
+                </button>  
+            </div>
+            
+           <div class="menu-item">
+                <button id="PAKBET" onclick="PAKBET()">
+                    <img src="foods/bp-removebg-preview.png" alt="button icon" class="button-img">
+                    <span class="button-text">Buko Pandan</span>
+                    <span class="button-price">₱40.00</span>
+                </button>  
+            </div>
+            
+
+
+
+
+
+
+               <div class="order-section">
+    <div class="counter">
+       <h3 class="qty-label">Qty</h3>
+        <button class="down" onClick='decreaseCount(event, this)' disabled>-</button>
+        <input type="number" value="0" disabled id="orderCount">
+        <button class="up" onClick='increaseCount(event, this)' disabled>+</button>
+    </div>
+    <button class="ord" id="placeOrderBtn" onclick="placeOrder()">ADD TO CART</button>
+   
+            
+          </div>
+
+
+          <div id="itemModal" class="modal" style="display: none;">
+            <div class="modal-content">
+              <span class="close-modal" style="cursor: pointer;">&times;</span>
+              <p id="modal-message">Your message here</p>
+              <button class="modal-ok" onclick="closeItemModal()">OK</button>
+            </div>
+          </div>
+          </div>
+     
+           <script src="sidedishes.js"></script>
+
+        </body>
+        </html>

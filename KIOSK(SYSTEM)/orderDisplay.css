@@ -1,0 +1,351 @@
+body {
+            background-image: url(foods/bg1.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: Calibri, sans-serif;
+        }
+        * {
+            box-sizing: border-box;
+            text-decoration: none;
+            margin: 1px;
+            padding: 0;
+        }
+        .navbar {
+            background: rgba(85, 83, 83, 0.553);
+            padding: 10px 30px;
+        }
+        .navdiv {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo a {
+            font-size: 35px;
+            font-weight: 600;
+            color: rgb(0, 0, 0);
+            margin-right: 30px;
+        }
+        .logo img {
+            height: 70px;
+            width: 70px;
+        }
+        .logo {
+            margin-left: 400px;
+        }
+        .cart a {
+            font-size: 35px;
+            font-weight: 600;
+            color: rgb(255, 255, 255);
+            margin-right: 30px;
+        }
+        .cart img {
+            height: 50px;
+            width: 50px;
+        }
+        .cart {
+            margin-right: 50px;
+        }
+        ul {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+            margin: 0;
+            padding: 0;
+            flex: 1;
+            justify-content: center;
+            align-items: center;
+           margin-right: 325px;
+        }
+        li {
+            position: relative; /* Make sure the li elements can contain pseudo-elements */
+        }
+        li a {
+            color: black;
+            font-size: 18px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+li:hover a {
+    color: #ff0000; /* Change text color on hover */
+}
+li:hover {
+
+    border-radius: 5px; /* Optional: adds rounded corners to the li */
+}
+
+.OrderPlace {
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 15px;
+    width: 1000px;
+    padding: 30px 1px;
+    text-align: center;
+    margin: 50px auto;
+    height: auto;
+    margin-bottom: 100px;
+}
+
+h1 {
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 3px;
+    border-radius: 25px;
+    margin-bottom: 35px;
+    text-align: center;
+    width: 200px;
+    display: inline-block;
+    margin-right: 15px;
+    margin-top: 5px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#orderSummary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#itemName {
+    text-align: left;
+    flex: 2;
+}
+
+#itemQty {
+    text-align: center;
+    flex: 1;
+    margin-right: 130px;
+}
+
+#itemPrice {
+    text-align: right;
+    flex: 1;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 1px;
+    max-height: 450px;
+    overflow-y: auto;
+    gap: 20px;
+}
+
+.Items, .Qty, .Price, .remove {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.Items li, .Qty li, .Price li, .remove li {
+    padding: 0;
+}
+
+.Items {
+    text-align: left;
+    flex: 2;
+    margin-left: -140px;
+}
+
+.remove {
+    text-align: center;
+    flex: 0.2;
+}
+
+.Qty {
+    text-align: center;
+    flex: 1;
+    margin-left: 20px;
+}
+
+.Price {
+    text-align: right;
+    flex: 1;
+    margin-left: 120px;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    color: rgb(255, 0, 0);
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: -5px;
+    margin-bottom: 1px;
+}
+
+.total {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+     display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+    text-align: right;
+    margin-right: 100px;
+}
+
+
+.total li {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.total::before {
+    content: "";
+    width: 100%;
+    max-width: 200px;
+    border-top: 2px solid #000;
+    margin-bottom: 10px;
+}
+
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* space between buttons */
+    margin-top: 20px;
+    margin-bottom: 10px;
+     margin:0 ;
+}
+
+.set, .clear {
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-size: 18px;
+    background-color: transparent;
+    border: 2px solid #ccc;
+    cursor: pointer;
+    box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-family: 'Courier New', Courier, monospace;
+   
+
+}
+
+.set:hover, .clear:hover {
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+}
+
+.clear{
+    margin-left: -580px;
+    
+}
+
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 20% auto;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    position: relative;
+    font-family: 'Courier New', Courier, monospace;
+    box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.25);
+}
+
+.close-modal {
+    position: absolute;
+    top: 0px;
+    right: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+.modal-ok, #modalYes, #modalNo, #checkoutOk {
+    color: black;
+    background-color: white;
+    border-radius: 8px;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    cursor: pointer;
+    padding: 5px 20px;
+}
+
+#modalYes, #modalNo {
+    padding: 10px 40px;
+    border-radius: 10px;
+}
+
+h2 {
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+/* Payment Method Modal (COD & Credit Card) Styling */
+#paymentModal .modal-content {
+    width: 350px;
+    padding: 30px;
+}
+
+.payment-btn {
+    color: white;
+    background-color: #4CAF50; /* Green for COD button */
+    border-radius: 12px;
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+    cursor: pointer;
+    padding: 15px 30px;
+    margin: 10px 0;
+    border: none;
+    transition: background-color 0.3s;
+    width: 100%;
+    text-align: center;
+}
+
+.payment-btn.card {
+    background-color: #2196F3; /* Blue for Credit Card button */
+}
+
+.payment-btn:hover {
+    opacity: 0.8;
+}
+
+.payment-btn:focus {
+    outline: none;
+}
+
+.payment-btn:active {
+    background-color: #3e8e41; /* Slightly darker green for COD on click */
+}
+
+/* Close Modal Styles for Payment Modal */
+#paymentModal .close {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+}

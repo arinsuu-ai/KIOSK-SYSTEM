@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+<meta charset= "UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="soup.css">
+<title>ORDERMENU</title>
+    </head>
+
+    <body>
+       <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo">
+              <img src="foods/bg2.png" alt="logo"></a>
+            </div>
+            <ul>
+                <li><a href="dashboard.html">Home</a></li>
+                <li><a href="ordermenu.html">Menu</a></li>
+                 <li><a href="about.html">About</a></li>
+            </ul>
+              <div class="cart">
+              <a href="orderDisplay.html">
+              <img src="foods/cart2.png" alt="cart">
+              </a>
+              </div>
+
+        </div>
+    </nav>
+
+
+                     <nav class="display">
+  <div class="category-box">
+    <h2>Menu Category</h2>
+  </div>
+
+  <ul class="nav-categories">
+    <li><a href="ordermenu.html" title="Proceed to SILOG">SILOG</a></li>
+    <li><a href="soup.html" title="Proceed to SIZZLING">SIZZLING</a></li>
+    <li><a href="sidedishes.html" title="Proceed to SIDE DISH">DESSERT</a></li>
+    <li><a href="drinks.html" title="Proceed to DRINKS">DRINKS</a></li>
+  </ul>
+</nav>
+
+
+
+                     <div class="MENU">
+    <h1>SIZZLING MENU</h1>
+    <div class="menu-items">
+          <div class="menu-item">
+                <button id="sinig" onclick="SINIGANG()">
+                    <img src="foods/SIZZ_SSG-1.png" alt="button icon" class="button-img">
+                    <span class="button-text">SIZZ SISIG</span>
+                    <span class="button-price">₱70.00</span>
+                </button>
+            </div>
+            
+            <div class="menu-item">
+                <button id="nilag" onclick="NILAGA()">
+                    <img src="foods/SIZZ_prk-2.png" alt="button icon" class="button-img">
+                    <span class="button-text">SIZZ PORKCHOP</span>
+                    <span class="button-price">₱75.00</span>
+                </button>
+            </div>
+            
+            <div class="menu-item">
+                <button id="PPITAN" onclick="PAPAITAN()">
+                    <img src="foods/peppersteak.png" alt="button icon" class="button-img">
+                    <span class="button-text">SIZZ PEPRSTEAK</span>
+                    <span class="button-price">₱60.00</span>
+                </button>
+            </div>
+            
+            <div class="menu-item">
+                <button id="MM" onclick="MAMI()">
+                    <img src="foods/tofu.png" alt="button icon" class="button-img">
+                    <span class="button-text">SIZZ TOFU</span>
+                    <span class="button-price">₱60.00</span>
+                </button>
+            </div>
+         
+        
+               <div class="order-section">
+    <div class="counter">
+       <h3 class="qty-label">Qty</h3>
+        <button class="down" onClick='decreaseCount(event, this)' disabled>-</button>
+        <input type="number" value="0" disabled id="orderCount">
+        <button class="up" onClick='increaseCount(event, this)' disabled>+</button>
+    </div>
+    <button class="ord" id="placeOrderBtn" onclick="placeOrder()">ADD TO CART</button>
+   
+          <div id="itemModal" class="modal" style="display: none;">
+            <div class="modal-content">
+              <span class="close-modal" style="cursor: pointer;">&times;</span>
+              <p id="modal-message">Your message here</p>
+              <button class="modal-ok" onclick="closeItemModal()">OK</button>
+            </div>
+          </div>
+
+          </div>
+
+
+<script src="soup.js">
+</script>
+        </body>
+        </html>

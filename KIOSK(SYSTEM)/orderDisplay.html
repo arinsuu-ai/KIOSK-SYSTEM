@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+<meta charset= "UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="orderDisplay.css">
+<title>ORDERMENU</title>
+    </head>
+
+    <body><nav class="navbar">
+  <div class="navdiv">
+    <div class="logo">
+      <img src="foods/bg2.png" alt="logo">
+    </div>
+    <ul>
+      <li><a href="dashboard.html">Home</a></li>
+      <li><a href="ordermenu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <div class="cart">
+      <a href="orderDisplay.html">
+        <img src="foods/cart2.png" alt="cart">
+      </a>
+    </div>
+  </div>
+</nav>
+
+
+
+<div class="OrderPlace">
+  <h1>Order Place</h1>
+  
+<div id="orderSummary">
+  <h2 id="itemName">Item</h2>
+  <h2 id="itemQty">Quantity</h2>
+  <h2 id="itemPrice">Price</h2>
+</div>
+
+<div class="container">
+  <ul class="remove">x</ul>
+  <ul class="Items"></ul>
+  <ul class="Qty"></ul>
+  <ul class="Price"></ul>
+</div>
+
+<ul class="total"></ul>
+
+
+<div class="action-buttons">
+ 
+
+  <button class="clear" id="clearButton" onclick="clearOrders()">CLEAR ORDER</button>
+  <button class="set" id="placeOrderBtn" onclick="set()">CHECK OUT</button>
+</div>
+</div>
+           
+            
+<div id="confirmationModal" class="modal" style="display: none;">
+              <div class="modal-content">
+                <span class="close" style="cursor: pointer;">&times;</span>
+                <p id="modalMessage"></p>
+                <div style="margin-top: 10px;">
+                  <button id="modalYes">Yes</button>
+                  <button id="modalNo">No</button>
+                </div>
+              </div>
+            </div>
+            
+            <div id="checkoutModal" class="modal" style="display: none;">
+              <div class="modal-content">
+                <span class="close" style="cursor: pointer;">&times;</span>
+                <p id="checkoutMessage">Checkout completed successfully!</p>
+                <div class="modal-buttons">
+                  <button id="checkoutOk">OK</button>
+                </div>
+              </div>
+            </div>
+            
+            <div id="paymentModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2>Select Payment Method</h2>
+    <button class="payment-btn" onclick="choosePayment('cash')">Cash on Delivery</button>
+    <button class="payment-btn" onclick="choosePayment('card')">Credit Card</button>
+  </div>
+</div>
+
+             <script src="orderDisplay.js"></script>
+        </body>
+        </html>
